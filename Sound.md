@@ -1,0 +1,1 @@
+Maybe not an ideal feature for a noisy event, but we figured since the speaker is on the board, we'd make you something to try. The menu includes basic beeps up to tune-with-harmony (sadly all at the same volume).
