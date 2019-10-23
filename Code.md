@@ -1,6 +1,4 @@
-# Badge Code
-
-All the code on your badge is here in this repository. If you want to tinker with your new gadget, or if you need to put the original code back onto the badge (these two things may be related) then you can do that!
+All the code on your badge is [in the GitHub repository](https://github.com/nexmo-community/campusbadge). If you want to tinker with your new gadget, or if you need to put the original code back onto the badge (these two things may be related) then you can do that!
 
 [Click here for fresh code to view and then upload from the Espruino IDE](https://www.espruino.com/ide/?settings={%22MODULE_AS_FUNCTION%22:true,%22SA%C2%ADVE_ON_SEND%22:1}&codeurl=https://raw.githubusercontent.com/nexmo-community/campusbadge/master/software/badge.js#) (devices bigger than a phone are recommended for this part)
 
