@@ -12,7 +12,7 @@ Put batteries in your battery pack and check the switch is **off** before you pl
 
 The pixl fits onto the board. The board has five lights along the top of it, and the pixl has a microUSB socket on its right hand side so hopefully this helps to line up the pieces!
 
-<img src="images/pixl.jpg" />
+<img src="https://raw.githubusercontent.com/nexmo-community/campusbadge/master/images/pixl.jpg" />
 
 Now turn it on, you will get to a screen that says "Your Name Here".
 
