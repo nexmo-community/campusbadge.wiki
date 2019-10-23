@@ -4,13 +4,14 @@ Welcome to [Vonage Campus](https://www.vonage.com/campus/)! This repo is dedicat
 
 The badge kit contains:
 
-* A [pixl.js](http://www.espruino.com/Pixl.js)
+* A [Pixl.js](http://www.espruino.com/Pixl.js)
 * A badge circuit board
 * A battery pack
+* 2 AAA batteries
 
-Put batteries in your battery pack and check the switch is **off** before you plug it into your board (look for a little sticky out bit on the plug and a groove on the socket for it to slot into).
+Put the batteries in your battery pack and check the switch is **off** before you plug it into your board (look for a little sticky out bit on the plug and a groove on the socket for it to slot into).
 
-The pixl fits onto the board. The board has five lights along the top of it, and the pixl has a microUSB socket on its right hand side so hopefully this helps to line up the pieces!
+The Pixl.js fits onto the board. The board has five lights along the top of it, and the Pixl.js has a micro-USB socket on its right hand side so hopefully this helps to line up the pieces!
 
 <img src="https://raw.githubusercontent.com/nexmo-community/campusbadge/master/images/pixl.jpg" />
 
