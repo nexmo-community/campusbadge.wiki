@@ -1,4 +1,4 @@
-It's the flappy bird game! Press **BTN3** in the bottom left to flap.
+It's the flappy bird game! Press **BTN3** in the bottom right to flap.
 
 <img src="https://github.com/nexmo-community/campusbadge/blob/master/images/flappy.jpg" />
 
