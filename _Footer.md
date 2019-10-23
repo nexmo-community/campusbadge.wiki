@@ -1,0 +1,1 @@
+Vonage Campus Badge project brought to you by the Nexmo (Vonage API Platform) Developer Relations Team. https://developer.nexmo.com
