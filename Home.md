@@ -7,7 +7,7 @@ The badge kit contains:
 * A [Pixl.js](http://www.espruino.com/Pixl.js)
 * A badge circuit board
 * A battery pack
-* 2 AAA batteries
+* 3 AAA batteries
 
 Put the batteries in your battery pack and check the switch is **off** before you plug it into your board (look for a little sticky out bit on the plug and a groove on the socket for it to slot into).
 
