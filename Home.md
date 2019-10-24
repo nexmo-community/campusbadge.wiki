@@ -8,12 +8,19 @@ The badge kit contains:
 * A badge circuit board
 * A battery pack
 * 3 AAA batteries
+* Sticky Velcro Dot
+* A Lanyard
 
-Put the batteries in your battery pack and check the switch is **off** before you plug it into your board (look for a little sticky out bit on the plug and a groove on the socket for it to slot into).
+Put the batteries in your battery pack and check the switch is **off** before you plug it into your board (look for a little sticky out bit on the plug and a groove on the socket for it to slot into). 
+There is an optional screw for your battery box to keep it shut, it should hold on with just the clip alone but if you want to be sure we have some small screwdrivers you can borrow.
 
 The Pixl.js fits onto the board. The board has five lights along the top of it, and the Pixl.js has a micro-USB socket on its right hand side so hopefully this helps to line up the pieces!
 
 <img src="https://raw.githubusercontent.com/nexmo-community/campusbadge/master/images/pixl.jpg" />
+
+You can attach the battery pack to the back of the badge using the velcro dot, you might want to loop the wire through behind the Pixl first, Make sure to put the velcro on the opposite side to the power switch.
+
+The lanyard will clip into the holes in the top of your badge circuit board, we don't recommend attaching to the Pixl directly.
 
 Now turn it on, you will get to a screen that says "Your Name Here".
 
@@ -32,7 +39,7 @@ The left hand side controls the menu (BTN1 and BTN4 to go up and down respective
 
 You can set your own name! Actually "First Name" is more like "top line of text" and "Second Name" is really "second line of text" so do whatever you like with these fields.
 
-1. Enable the bluetooth on your badge by selecting "Make Connectable" from the menu.
+1. Enable the Bluetooth on your badge by selecting "Make Connectable" from the menu.
 
 2. Go to <https://static.nexmodev.com/badge.html> on your phone and enter your details.
 
