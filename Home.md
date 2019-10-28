@@ -19,7 +19,7 @@ The badge kit contains:
 
 2. The Pixl.js fits onto the board. The board has five lights along the top of it, and the Pixl.js has a micro-USB socket on its right hand side so hopefully this helps to line up the pieces! Line up the pins and holes on the _left_ hand side (there are variable numbers of pins and holes, that's expected).
 
-    <video><source src="https://raw.githubusercontent.com/nexmo-community/campusbadge/master/images/battery-assembly.mp4"></video>
+    <img src="https://raw.githubusercontent.com/nexmo-community/campusbadge/master/images/badge-assembly-less-frames.gif" />
 
 3. You can attach the battery pack to the back of the badge using the velcro dots, you might want to loop the wire through behind the Pixl first, Make sure to put the velcro on the opposite side to the power switch.
 
