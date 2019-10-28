@@ -11,18 +11,21 @@ The badge kit contains:
 * Sticky Velcro Dot
 * A Lanyard
 
-Put the batteries in your battery pack and check the switch is **off** before you plug it into your board (look for a little sticky out bit on the plug and a groove on the socket for it to slot into). 
-There is an optional screw for your battery box to keep it shut, it should hold on with just the clip alone but if you want to be sure we have some small screwdrivers you can borrow.
+1. Put the batteries in your battery pack and check the switch is **off** before you plug it into your board (look for a little sticky out bit on the plug and a groove on the socket for it to slot into). 
 
-The Pixl.js fits onto the board. The board has five lights along the top of it, and the Pixl.js has a micro-USB socket on its right hand side so hopefully this helps to line up the pieces!
+    <img src="https://raw.githubusercontent.com/nexmo-community/campusbadge/master/images/board-with-battery.jpg" />
 
-<img src="https://raw.githubusercontent.com/nexmo-community/campusbadge/master/images/pixl.jpg" />
+    There is an optional screw for your battery box to keep it shut, it should hold on with just the clip alone but if you want to be sure we have some small screwdrivers you can borrow.
 
-You can attach the battery pack to the back of the badge using the velcro dot, you might want to loop the wire through behind the Pixl first, Make sure to put the velcro on the opposite side to the power switch.
+2. The Pixl.js fits onto the board. The board has five lights along the top of it, and the Pixl.js has a micro-USB socket on its right hand side so hopefully this helps to line up the pieces! Line up the pins and holes on the _left_ hand side (there are variable numbers of pins and holes, that's expected).
 
-The lanyard will clip into the holes in the top of your badge circuit board, we don't recommend attaching to the Pixl directly.
+    <video><source src="https://raw.githubusercontent.com/nexmo-community/campusbadge/master/images/battery-assembly.mp4"></video>
 
-Now turn it on, you will get to a screen that says "Your Name Here".
+3. You can attach the battery pack to the back of the badge using the velcro dots, you might want to loop the wire through behind the Pixl first, Make sure to put the velcro on the opposite side to the power switch.
+
+4. The lanyard attaches into the holes in the top of your badge circuit board, we don't recommend attaching to the Pixl directly.
+
+5. Now turn it on, you will get to a screen that says "Your Name Here".
 
 ### Buttons
 
